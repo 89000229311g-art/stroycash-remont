@@ -29,6 +29,11 @@ section[id],article[id],div[id]{scroll-margin-top:85px}
   .mobile-site-nav li a{display:inline-block;padding:.28rem 0;text-decoration:underline;text-underline-offset:.18em}
 }
 @media(max-width:640px){.hero .hero-grid{padding-inline:16px}}
+
+/* mobile-contact-bar:start */
+.mobile-contact-bar{display:none}
+@media(max-width:640px){body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}.mobile-contact-bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid #dfe0e7;box-shadow:0 -4px 18px #23273514}.mobile-contact-bar a{display:flex;align-items:center;justify-content:center;min-width:0;min-height:48px;padding:10px 8px;line-height:24px;font-weight:700;border:1px solid #4348bd;border-radius:10px;text-decoration:none;background:#fff;color:#353ba5}.mobile-contact-bar a:first-child{background:#4348bd;color:#fff}}
+/* mobile-contact-bar:end */
 </style>
 </head>
 <body>
@@ -55,5 +60,5 @@ section[id],article[id],div[id]{scroll-margin-top:85px}
 <section class="contact" id="contacts"><div class="wrap" id="calculation"><div class="head"><h2>Обсудить ремонт квартиры</h2><p>Расскажите о площади, состоянии квартиры и нужных работах. Уточним, какие сведения нужны для предварительного расчёта.</p></div><div class="actions"><a class="btn primary" href="tel:+79303346176">Позвонить</a><a class="btn primary" href="https://max.ru/u/f9LHodD0cOI8l4mChhZ4f0Tbws6UNPgNpnUav_FrcS0PDjv4wsmTMEw2nj0">Написать в MAX</a><a class="btn light" href="mailto:stroycash2020@mail.ru">Написать на почту</a></div><p class="muted">ООО «СТРОЙ КЭШ» · ИНН 5029254663 · ОГРН 1205000026087 · +7 930 334-61-76 · stroycash2020@mail.ru</p></div></section>
 </main>
 <footer><div class="wrap foot"><span>© 2026 ООО «СТРОЙ КЭШ»</span><span><a href="/about">Контакты и реквизиты</a> · <a href="/policy">Политика обработки данных</a> · <a href="/agreement">Согласие на обработку данных</a></span></div></footer>
-</body>
+<!-- mobile-contact-bar:start --><nav class="mobile-contact-bar" aria-label="Быстрая связь по ремонту"><a href="tel:+79303346176" aria-label="Позвонить в Строй Кэш по поводу ремонта">Позвонить</a><a href="https://max.ru/u/f9LHodD0cOI8l4mChhZ4f0Tbws6UNPgNpnUav_FrcS0PDjv4wsmTMEw2nj0" aria-label="Написать в MAX по поводу ремонта">MAX</a></nav><!-- mobile-contact-bar:end --></body>
 </html>
