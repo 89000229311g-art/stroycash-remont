@@ -1,0 +1,12 @@
+--- before.conf
++++ candidate.conf
+@@ -228,5 +228,9 @@
+ 
+     location / { try_files $uri $uri/ =404; }
+ 
++    # Error documents must not be indexed as successful pages.
++    location = /404.html { return 404; }
++    location = /page52048683.html { internal; }
++
+     error_page 404 /page52048683.html;
+ }
