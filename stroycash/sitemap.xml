@@ -5,13 +5,13 @@
 
   <!-- Основные услуги -->
   <url><loc>https://remont.stroycash.ru/remont</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://remont.stroycash.ru/remontdomov</loc><lastmod>2026-06-01</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://remont.stroycash.ru/remontdomov</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
   <url><loc>https://remont.stroycash.ru/klinika</loc><lastmod>2026-06-01</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
   <url><loc>https://remont.stroycash.ru/stomatologiy</loc><lastmod>2026-06-01</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
   <url><loc>https://remont.stroycash.ru/disign</loc><lastmod>2026-06-01</lastmod><changefreq>weekly</changefreq><priority>0.80</priority></url>
 
   <!-- Услуги по объектам -->
-  <url><loc>https://remont.stroycash.ru/vanna</loc><lastmod>2026-06-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://remont.stroycash.ru/vanna</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
   <url><loc>https://remont.stroycash.ru/sanuzel</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://remont.stroycash.ru/novostroika</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
   <url><loc>https://remont.stroycash.ru/ofisov</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
@@ -19,8 +19,8 @@
   <url><loc>https://remont.stroycash.ru/otdelka</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
 
   <!-- Спецуслуги -->
-  <url><loc>https://remont.stroycash.ru/engineering</loc><lastmod>2026-06-01</lastmod><changefreq>monthly</changefreq><priority>0.70</priority></url>
-  <url><loc>https://remont.stroycash.ru/shtukaturka</loc><lastmod>2026-06-01</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>https://remont.stroycash.ru/engineering</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.70</priority></url>
+  <url><loc>https://remont.stroycash.ru/shtukaturka</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://remont.stroycash.ru/styajka</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://remont.stroycash.ru/mebel</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.70</priority></url>
 
@@ -35,7 +35,7 @@
   <url><loc>https://remont.stroycash.ru/remont-v-novostrojke</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://remont.stroycash.ru/remont-vannoj-cena</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
   <url><loc>https://remont.stroycash.ru/kak-vybrat-stroitelnuyu-kompaniyu</loc><lastmod>2026-06-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
-  <url><loc>https://remont.stroycash.ru/blog/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://remont.stroycash.ru/blog/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://remont.stroycash.ru/blog/kak-sravnit-smety-remonta/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://remont.stroycash.ru/portfolio-discovery.html</loc></url>
 <url><loc>https://remont.stroycash.ru/portfolio-apartments.html</loc></url>
