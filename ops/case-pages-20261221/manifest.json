@@ -1,0 +1,25 @@
+{
+  "sourceCommit": "88615d222a92553cb2a42feb69ee58eb67ec6980",
+  "before": {
+    "sitemap.xml": "d301a8d6341792553e5ce8b26d682328abceb6b367e1ccb93345fe2ca8dcb0df",
+    "portfolio-discovery.html": "cc9a1e92ccda09c03e42e30a0de5ee4dca1d32a6e035aa2db6c66bee5522c3da",
+    "portfolio-apartments.html": "4d8e02fbb7828a4ab8e5691e58f23b5272a5aa1385296bb31b6e2ccf98197fb4",
+    "case-mosfilmovskaya.html": null,
+    "case-akademika-pavlova.html": null,
+    "case-discovery-84-green.html": null,
+    "case-discovery-84-light.html": null,
+    "case-discovery-48.html": null
+  },
+  "after": {
+    "sitemap.xml": "b5eb94f14f5602949ac167690e416f451974cad2f11c68d248340dce6a7e73b2",
+    "portfolio-discovery.html": "9e05e4c9b93a5f565482f774e9190488268704d19a8e7df867d39bfd44c24940",
+    "portfolio-apartments.html": "0a2d154df6d04b5ce009752eac301d7cb2a5b3bd03a9353a18f507edf6849cdf",
+    "case-mosfilmovskaya.html": "34e5a045286c54a0d72928a4921cc558da26f8cb8f9c9d7950e6650ff792f01f",
+    "case-akademika-pavlova.html": "1a2ad22066c4fc63eb7c446fa62c396a5706da710dbcb7656b73c2e94b6f540f",
+    "case-discovery-84-green.html": "f009babf8316c36cd9b74ca43d13f3b9af59aff1b90684280bb5d9da86cc112c",
+    "case-discovery-84-light.html": "9f8511d796e988b730d01abad3f5684af03824a2d837620f2af1b3df33ed4d26",
+    "case-discovery-48.html": "deabd27b41333cd90b08427826a44f2ca694ba21ff6a85a1d5b612a9d62e0fd6"
+  },
+  "newPages": 5,
+  "newImages": 0
+}
