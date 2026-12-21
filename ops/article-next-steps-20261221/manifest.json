@@ -1,0 +1,54 @@
+{
+  "sourceCommit": "74f60bee632eca8512656f3b9714652c23b67033",
+  "pages": [
+    {
+      "file": "article_etapy_remonta.html",
+      "url": "https://remont.stroycash.ru/chto-vhodit-v-remont",
+      "before": "0dd470b6d59319c1fbeeaa1f5ea3954da38e8c977adde96253d94e646af7cd88",
+      "formCount": 0,
+      "sha256": "14756706ef78d8f7d1c303e3fd501c7dc6364d710aeb6a12e59adeae3802b7a0",
+      "caseLinks": [
+        [
+          "/case-mosfilmovskaya.html",
+          "Квартира на Мосфильмовской улице — 13 фото"
+        ],
+        [
+          "/case-akademika-pavlova.html",
+          "Квартира в ЖК «Академика Павлова» — 9 фото"
+        ]
+      ],
+      "galleryFragment": "<ul class=\"article-case-links\"><li><a href=\"/case-mosfilmovskaya.html\">Квартира на Мосфильмовской улице — 13 фото</a></li><li><a href=\"/case-akademika-pavlova.html\">Квартира в ЖК «Академика Павлова» — 9 фото</a></li></ul>",
+      "ctaFragment": "<p><a class=\"article-next-step\" href=\"https://stroycash.ru/smeta\">Посчитать черновик сметы</a></p><p>В калькуляторе укажите объёмы работ и свои цены за единицу. Результат предварительный.</p>"
+    },
+    {
+      "file": "article_novostrojka.html",
+      "url": "https://remont.stroycash.ru/remont-v-novostrojke",
+      "before": "3d6d3ac6a81bb5c89e3391a808d31297208094f26e13134caa87a340ac01930f",
+      "formCount": 0,
+      "sha256": "2536891d48ccc2d63f3533acf07bcc81dc37252ff9687b5d41259088fbcdb983",
+      "caseLinks": [
+        [
+          "/case-discovery-48.html",
+          "Квартира 48 м² в ЖК «Дискавери» — 6 фото"
+        ],
+        [
+          "/case-discovery-84-light.html",
+          "Квартира 84 м² со светлой кухней в ЖК «Дискавери» — 15 фото"
+        ]
+      ],
+      "galleryFragment": "<ul class=\"article-case-links\"><li><a href=\"/case-discovery-48.html\">Квартира 48 м² в ЖК «Дискавери» — 6 фото</a></li><li><a href=\"/case-discovery-84-light.html\">Квартира 84 м² со светлой кухней в ЖК «Дискавери» — 15 фото</a></li></ul>",
+      "ctaFragment": "<p><a class=\"article-next-step\" href=\"https://stroycash.ru/smeta\">Посчитать черновик сметы</a></p><p>В калькуляторе укажите объёмы работ и свои цены за единицу. Результат предварительный.</p>"
+    }
+  ],
+  "before": {
+    "article_etapy_remonta.html": "0dd470b6d59319c1fbeeaa1f5ea3954da38e8c977adde96253d94e646af7cd88",
+    "article_novostrojka.html": "3d6d3ac6a81bb5c89e3391a808d31297208094f26e13134caa87a340ac01930f",
+    "sitemap.xml": "18dd72587f180842907bbbf5e8bfb90b9431f4e6ce6e1d09767b260edeaccbae"
+  },
+  "after": {
+    "article_etapy_remonta.html": "14756706ef78d8f7d1c303e3fd501c7dc6364d710aeb6a12e59adeae3802b7a0",
+    "article_novostrojka.html": "2536891d48ccc2d63f3533acf07bcc81dc37252ff9687b5d41259088fbcdb983",
+    "sitemap.xml": "475aea11d2889932b282c68c2991b428c01db87384fd2250693ca629e569432c"
+  },
+  "style": "<style id=\"article-next-step-style\">.article-next-step{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:48px;box-sizing:border-box;padding:12px 18px;border-radius:10px;background:#4348bd;color:#fff!important;font-weight:600;line-height:1.4;text-decoration:none!important;overflow-wrap:anywhere}.article-case-links{padding-left:22px;overflow-wrap:anywhere}.article-case-links a{display:inline-block;padding:8px 0;line-height:1.5}</style>"
+}
