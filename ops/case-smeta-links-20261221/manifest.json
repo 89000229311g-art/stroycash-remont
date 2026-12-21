@@ -1,0 +1,17 @@
+{
+  "before": {
+    "case-mosfilmovskaya.html": "34e5a045286c54a0d72928a4921cc558da26f8cb8f9c9d7950e6650ff792f01f",
+    "case-akademika-pavlova.html": "1a2ad22066c4fc63eb7c446fa62c396a5706da710dbcb7656b73c2e94b6f540f",
+    "case-discovery-84-green.html": "f009babf8316c36cd9b74ca43d13f3b9af59aff1b90684280bb5d9da86cc112c",
+    "case-discovery-84-light.html": "9f8511d796e988b730d01abad3f5684af03824a2d837620f2af1b3df33ed4d26",
+    "case-discovery-48.html": "deabd27b41333cd90b08427826a44f2ca694ba21ff6a85a1d5b612a9d62e0fd6"
+  },
+  "after": {
+    "case-mosfilmovskaya.html": "f467bb0ab80ec58e556e54d2145672d41de79955e6cd2760ca8a8a475f572d3b",
+    "case-akademika-pavlova.html": "b674b6be1894b6efe50bb7ca5960efbb35132d7fe5e8e232f4057cf10c459620",
+    "case-discovery-84-green.html": "7e7bb969316e7cbe25f9ad9682c5f00c9d703afaaa346de40ef4be76d7c30063",
+    "case-discovery-84-light.html": "d8b0fd243707dc375f4f5d2f6a07e284ed176e31ec9a8fce1bacd529a388ffb6",
+    "case-discovery-48.html": "d561632e5b4423dda874813836941051867d764a7c54d257b57abcf719af0bcd"
+  },
+  "sourceCommit": "ccbf9ae46a3e87483c8f47e4a4e0fb573e0a2a79"
+}
